@@ -22,3 +22,8 @@ function getusers()
 {
     return [{id:1, name: "Nitesh"}]
 }
+
+function getblogs()
+{
+    return [{blogs: "editorial section", article: "Hindustan times"}]
+}
